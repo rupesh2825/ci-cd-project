@@ -24,7 +24,7 @@ jobs:
         uses: docker/build-push-action@v4
         with:
           push: true
-          tags: rupesh2825/ci-cd-demo:latest
+          tags: rupesh2805/ci-cd-project:latest
 
       - name: Run container test
-        run: docker run -d -p 5000:5000 rupesh2825/ci-cd-demo:latest
+        run: docker run -d -p 5000:5000 rupesh2805/ci-cd-project:latest
